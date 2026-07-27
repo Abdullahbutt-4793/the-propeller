@@ -20,7 +20,9 @@ Many students have strong potential but face:
 
 ## Live deployed URL
 
-[Open the live app](https://the-propeller-602468124225.us-west1.run.app)
+**Live Application:** [https://the-propeller.ai.studio](https://the-propeller.ai.studio)
+
+Raw URL: `https://the-propeller.ai.studio`
 
 ## Features
 
