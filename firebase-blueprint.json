@@ -1,0 +1,59 @@
+{
+  "entities": {
+    "users": {
+      "title": "User",
+      "description": "User account information and authentication details",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "authProvider": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["name", "email"]
+    },
+    "profiles": {
+      "title": "Profile",
+      "description": "Student CV, skills, career goals, deadline, and availability profile",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "fullName": { "type": "string" },
+        "university": { "type": "string" },
+        "department": { "type": "string" },
+        "skills": { "type": "array", "items": { "type": "string" } },
+        "goal": { "type": "string" },
+        "deadline": { "type": "string" },
+        "cvText": { "type": "string" },
+        "hoursPerWeek": { "type": "number" },
+        "cachedResults": {
+          "type": "object",
+          "description": "Stored analysis results for CV Analyzer, Intelligence, and Career Roadmap indexed by input hash"
+        }
+      },
+      "required": ["userId"]
+    },
+    "opportunities": {
+      "title": "Opportunity",
+      "description": "The shared verified-programs pool and course/cert data",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "organization": { "type": "string" },
+        "type": { "type": "string" },
+        "location": { "type": "string" },
+        "eligibility": { "type": "string" },
+        "deadline": { "type": "string" },
+        "officialUrl": { "type": "string" },
+        "verifiedByUserId": { "type": "string" },
+        "verifiedByUserName": { "type": "string" },
+        "verifiedAt": { "type": "string" },
+        "priorityTier": { "type": "string" },
+        "whyFit": { "type": "string" },
+        "verificationDetails": { "type": "string" },
+        "isVerifiedProgram": { "type": "boolean" }
+      },
+      "required": ["title", "officialUrl"]
+    }
+  }
+}

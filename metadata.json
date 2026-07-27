@@ -1,0 +1,6 @@
+{
+  "name": "THE PROPELLER",
+  "description": "The AI platform that propels ambitious students to global scholarships, hackathons, internships, research, and career roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
