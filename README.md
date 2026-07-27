@@ -49,7 +49,7 @@ Many students have strong potential but face:
 
 The main AI feature is **Contextual Intelligence**.
 
-Instead of using one generic prompt for everything, the app uses stage-based AI reasoning tailored to the student's profile and target opportunity. It also uses search-grounded reasoning to work with live, verified data from the web.
+Instead of using one generic prompt for everything, the app uses stage-based AI reasoning tailored to the student's profile and target opportunity. It also uses search-grounded reasoning to work with real-time verified data.
 
 ### What it does
 - Reads the student profile once
@@ -113,4 +113,4 @@ Base your reasoning on the extracted profile and real-time verified data.
 
 <img width="1000" height="1618" alt="Screenshot 2026-07-27 160648" src="https://github.com/user-attachments/assets/fd641974-49c9-4df9-905b-c8cd584a2991" />
 
-<img width="1040" height="1680" alt="Screenshot 2026-07-27 160702" src="https://github.com/user-attachments/assets/a604874" />
+<img width="1040" height="1680" alt="Screenshot 2026-07-27 160702" src="https://github.com/user-attachments/assets/a6048747f1e8-4b2e-9c3e-8e1f-5f8c6d9a2b1e" />
