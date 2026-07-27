@@ -51,7 +51,7 @@ Raw URL: `https://the-propeller.ai.studio`
 
 The main AI feature is **Contextual Intelligence**.
 
-Instead of using one generic prompt for everything, the app uses stage-based AI reasoning tailored to the student's profile and target opportunity. It also uses search-grounded reasoning to work with real-time verified data.
+Instead of using one generic prompt for everything, the app uses stage-based AI reasoning tailored to the student's profile and target opportunity. It also uses search-grounded reasoning to work with real-time verified data from Google Search, ensuring all opportunity recommendations are current and accurate.
 
 ### What it does
 - Reads the student profile once
@@ -116,3 +116,88 @@ Base your reasoning on the extracted profile and real-time verified data.
 <img width="1000" height="1618" alt="Screenshot 2026-07-27 160648" src="https://github.com/user-attachments/assets/fd641974-49c9-4df9-905b-c8cd584a2991" />
 
 <img width="1040" height="1680" alt="Screenshot 2026-07-27 160702" src="https://github.com/user-attachments/assets/a6048747f1e8-4b2e-9c3e-8e1f-5f8c6d9a2b1e" />
+
+## How to Use the App
+
+THE PROPELLER is designed for a seamless, guided experience.
+
+1. **Get Started:** Upon landing, click **"Skip Login — Grader / Demo Access"** to immediately access the platform without creating an account.
+
+2. **Set Up Your Profile:** Complete the 3-step intake form. Input your university, skills, and career goal.
+
+3. **Launch Intelligence:** On the Dashboard, click **"Launch Profile Intelligence."** The AI will analyze your CV, rank your knowledge level, scan for eligible opportunities, and identify specific skill gaps.
+
+4. **Explore Modules:**
+   - **CV Analyzer:** For granular, line-by-line feedback.
+   - **Opportunity Finder:** Browse personalized opportunities. Click **"Lock In This Goal"** on any entry to signal your intent to the system.
+   - **Career Roadmap:** Generates a week-by-week plan toward your locked goal.
+   - **Skills Gap Analyzer:** View your specific gap-closing resources.
+   - **Job Readiness Coach:** Paste job descriptions for interview prep.
+
+## How to Run the Project
+
+### For Evaluators (Quick Access)
+
+The fastest way to evaluate the platform:
+
+1. Visit the live application: **[https://the-propeller.ai.studio](https://the-propeller.ai.studio)**
+2. Click **"Skip Login — Grader / Demo Access"** on the landing page
+3. Complete the demo profile to instantly access all platform features
+
+### For Local Development
+
+If you wish to review the source code or run the application locally:
+
+#### Prerequisites
+- Node.js 18+ and npm
+- Google Gemini API key
+- Google Cloud Firestore credentials (optional, for database persistence)
+
+#### Installation Steps
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Abdullahbutt-4793/the-propeller.git
+   cd the-propeller
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Configure Environment:**
+   Create a `.env.local` file in the root directory and add your credentials:
+   ```
+   VITE_GEMINI_API_KEY=your_gemini_api_key_here
+   VITE_GEMINI_MODEL_NAME=gemini-2.5-flash
+   VITE_FIREBASE_PROJECT_ID=your_firebase_project_id
+   VITE_FIREBASE_API_KEY=your_firebase_api_key
+   ```
+
+4. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+5. **Access:** Open `http://localhost:5173` in your browser
+
+6. **Build for production:**
+   ```bash
+   npm run build
+   npm run preview
+   ```
+
+### Backend (Optional)
+If running the backend locally:
+```bash
+cd backend
+npm install
+npm start
+```
+
+The backend API will run on the configured port (default: 5000).
+
+---
+
+**Ready to evaluate?** Start with the live link above for the fastest, no-setup experience. All features are accessible via the "Grader / Demo Access" button.
